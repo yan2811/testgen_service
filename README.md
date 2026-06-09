@@ -70,7 +70,7 @@ async def test_create_user_edge_cases(client, payload):
 ### 1. 安装
 
 ```bash
-git clone https://github.com/your-username/testgen-service.git
+git clone https://github.com/yan2811/testgen_service.git
 cd testgen-service
 pip install -e ".[dev]"
 ```
